@@ -1,0 +1,68 @@
+{
+  "municipality": "Example City",
+  "last_updated": "2024-01-01",
+  "contact_info": {
+    "waste_management_office": "waste@examplecity.gov",
+    "phone": "+1-555-0123",
+    "website": "https://examplecity.gov/waste"
+  },
+  "policies": {
+    "plastic bottles": {
+      "category": "RECYCLABLE",
+      "instructions": "Rinse clean, remove caps (check if caps are recyclable locally), and place in recycling bin. Bottles should be empty and clean.",
+      "special_notes": "Some municipalities accept caps, others don't. Check local rules."
+    },
+    "batteries": {
+      "category": "HAZARDOUS",
+      "instructions": "Do NOT place in regular trash. Take to designated battery collection points at electronics stores, municipal facilities, or use special collection programs.",
+      "special_notes": "Lithium batteries require special handling. Tape terminals before disposal."
+    },
+    "food waste": {
+      "category": "ORGANIC",
+      "instructions": "Place in organic/compost bin. Remove any packaging, stickers, or non-organic materials first.",
+      "special_notes": "Meat and dairy may have different rules in some areas."
+    },
+    "electronics": {
+      "category": "HAZARDOUS",
+      "instructions": "Take to e-waste collection facility or use manufacturer take-back programs. Do not place in regular trash.",
+      "special_notes": "Many electronics contain hazardous materials and valuable recyclable components."
+    },
+    "glass jars": {
+      "category": "RECYCLABLE",
+      "instructions": "Rinse clean, remove labels if possible, and place in glass recycling bin. Some areas require separation by color.",
+      "special_notes": "Broken glass should be wrapped safely and may go to general waste."
+    },
+    "pizza boxes": {
+      "category": "RECYCLABLE",
+      "instructions": "If clean and free of grease/food, place in recycling. If greasy or contaminated, place in organic or general waste.",
+      "special_notes": "Grease contamination makes cardboard unrecyclable."
+    }
+  },
+  "special_rules": [
+    {
+      "keywords": ["medical", "medicine", "prescription", "pharmaceutical"],
+      "category": "HAZARDOUS",
+      "instructions": "Do NOT flush medications. Take to pharmacy take-back programs or special collection events. Some areas have permanent drop-off locations.",
+      "special_notes": "Proper disposal prevents water contamination and misuse."
+    },
+    {
+      "keywords": ["paint", "paint can", "latex", "oil-based"],
+      "category": "HAZARDOUS",
+      "instructions": "Take to hazardous waste facility. Dried latex paint may be acceptable in general waste in some areas - check local rules.",
+      "special_notes": "Never pour paint down drains or into storm drains."
+    },
+    {
+      "keywords": ["styrofoam", "polystyrene", "foam"],
+      "category": "GENERAL_LANDFILL",
+      "instructions": "Most municipalities do not accept Styrofoam in recycling. Place in general waste unless a special program exists.",
+      "special_notes": "Consider avoiding Styrofoam when possible. Some shipping stores accept clean packing foam."
+    }
+  ],
+  "general_guidelines": {
+    "recycling": "Rinse containers clean, remove caps and labels when possible, and check local guidelines for accepted materials.",
+    "organic": "Remove all non-organic materials including plastic, stickers, and rubber bands.",
+    "hazardous": "Never mix different types of hazardous waste. Keep in original containers when possible.",
+    "general_waste": "Use as last resort. Consider if items can be reused, repaired, or recycled first."
+  }
+}
+
